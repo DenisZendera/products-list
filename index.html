@@ -52,7 +52,7 @@
       grid-column: 1 / -1;
     }
 
-    /* products */
+    /* Products Grid */
     .products{
       display: grid;
       grid-template-columns: 1fr;
@@ -163,7 +163,7 @@
       border: none;
     }
 
-    /* Cart  */
+    /* Cart Summary Sidebar */
     .cart{
       background-color: var(--cart-color);
       height: fit-content;
@@ -353,7 +353,7 @@
       display: none !important;
     }
 
-    /*pop up */
+    /* Modal Context */
     .blur-screen{
       position: fixed;
       left: 0;
@@ -449,7 +449,7 @@
     .attribution { font-size: 0.6875rem; text-align: center; padding: 1rem 0; }
     .attribution a { color: hsl(228, 45%, 44%); }
 
-
+  
     @media (min-width: 1024px) {
       main {
         max-width: 1200px;
@@ -546,7 +546,7 @@
 
     async function getProducts(){
       try {
-        const response = await fetch('../data.json');
+        const response = await fetch('./data.json');
         if(!response.ok){
           throw new Error('Could not fetch resource');
         }
